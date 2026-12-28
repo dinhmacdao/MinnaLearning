@@ -23,3 +23,7 @@ ui-debug.log
 .DS_Store
 Thumbs.db
 *.local
+
+# Else
+old-app.html
+*.md
