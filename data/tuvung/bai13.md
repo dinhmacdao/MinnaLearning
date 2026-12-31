@@ -1,0 +1,138 @@
+---
+domain: vocab
+group: "13"
+groupTitle: "Bài 13 - Minna no Nihongo"
+---
+items:
+  - prompt: "遊びます"
+    kana: "あそびます"
+    romaji: ["asobimasu"]
+    meaning: "chơi"
+    subType: "verb"
+    note: "DU - Nhóm I"
+  - prompt: "泳ぎます"
+    kana: "およぎます"
+    romaji: ["oyogimasu"]
+    meaning: "bơi"
+    subType: "verb"
+    note: "VỊNH - Nhóm I"
+  - prompt: "迎えます"
+    kana: "むかえます"
+    romaji: ["mukaemasu"]
+    meaning: "đón"
+    subType: "verb"
+    note: "NGHÊNH - Nhóm II"
+  - prompt: "疲れます"
+    kana: "つかれます"
+    romaji: ["tsukaremasu", "tukaremasu"]
+    meaning: "mệt"
+    subType: "verb"
+    note: "BÌ - Nhóm II"
+  - prompt: "結婚します"
+    kana: "けっこんします"
+    romaji: ["kekkonshimasu", "kekkonsimasu"]
+    meaning: "kết hôn"
+    subType: "verb"
+    note: "KẾT HÔN - Nhóm III"
+  - prompt: "買い物します"
+    kana: "かいものします"
+    romaji: ["kaimonoshimasu", "kaimonosimasu"]
+    meaning: "mua sắm"
+    subType: "verb"
+    note: "MÃI VẬT - Nhóm III"
+  - prompt: "食事します"
+    kana: "しょくじします"
+    romaji: ["shokujishimasu", "syokuzisimasu"]
+    meaning: "dùng bữa, ăn cơm"
+    subType: "verb"
+    note: "THỰC SỰ - Nhóm III"
+  - prompt: "散歩します"
+    kana: "さんぽします"
+    romaji: ["sanposhimasu", "sanposimasu"]
+    meaning: "đi dạo"
+    subType: "verb"
+    note: "TẢN BỘ - Nhóm III"
+  - prompt: "大変"
+    kana: "たいへん"
+    romaji: ["taihen"]
+    meaning: "vất vả, khó khăn"
+    subType: "adj"
+    note: "ĐẠI BIẾN - Tính từ đuôi な"
+  - prompt: "欲しい"
+    kana: "ほしい"
+    romaji: ["hoshii", "hosii"]
+    meaning: "muốn (có cái gì)"
+    subType: "adj"
+    note: "DỤC - Tính từ đuôi い"
+  - prompt: "広い"
+    kana: "ひろい"
+    romaji: ["hiroi"]
+    meaning: "rộng"
+    subType: "adj"
+    note: "QUẢNG - Tính từ đuôi い"
+  - prompt: "狭い"
+    kana: "せまい"
+    romaji: ["semai"]
+    meaning: "hẹp"
+    subType: "adj"
+    note: "HIỆP - Tính từ đuôi い"
+  - prompt: "プール"
+    kana: "プール"
+    romaji: ["puuru", "puru"]
+    meaning: "bể bơi, hồ bơi"
+    subType: "noun"
+    note: "Từ mượn (pool)"
+  - prompt: "川"
+    kana: "かわ"
+    romaji: ["kawa"]
+    meaning: "con sông"
+    subType: "noun"
+    note: "XUYÊN"
+  - prompt: "美術"
+    kana: "びじゅつ"
+    romaji: ["bijutsu", "bizyutu"]
+    meaning: "mỹ thuật"
+    subType: "noun"
+    note: "MỸ THUẬT"
+  - prompt: "釣り"
+    kana: "つり"
+    romaji: ["tsuri", "turi"]
+    meaning: "câu cá"
+    subType: "noun"
+    note: "ĐIẾU"
+  - prompt: "スキー"
+    kana: "スキー"
+    romaji: ["sukii", "suki"]
+    meaning: "trượt tuyết"
+    subType: "noun"
+    note: "Từ mượn (ski)"
+  - prompt: "週末"
+    kana: "しゅうまつ"
+    romaji: ["shuumatsu", "syuumatu"]
+    meaning: "cuối tuần"
+    subType: "noun"
+    note: "CHU MẠT"
+  - prompt: "正月"
+    kana: "しょうがつ"
+    romaji: ["shougatsu", "syougatu"]
+    meaning: "Tết dương lịch"
+    subType: "noun"
+    note: "CHÍNH NGUYỆT (thường nói お正月)"
+  - prompt: "～ごろ"
+    kana: "～ごろ"
+    romaji: ["goro"]
+    meaning: "khoảng ~ (thời điểm)"
+    subType: "other"
+    note: "Đứng sau mốc thời gian"
+  - prompt: "何か"
+    kana: "なにか"
+    romaji: ["nanika"]
+    meaning: "cái gì đó"
+    subType: "other"
+    note: "HÀ - Đại từ bất định"
+  - prompt: "どこか"
+    kana: "どこか"
+    romaji: ["dokoka"]
+    meaning: "đâu đó, chỗ nào đó"
+    subType: "other"
+    note: "Đại từ bất định chỉ địa điểm"

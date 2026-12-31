@@ -1,0 +1,138 @@
+---
+domain: other
+group: "lien_tu"
+groupTitle: "02. Liên từ & Từ nối câu (N5-N4)"
+---
+items:
+  - prompt: "けど"
+    kana: "けど"
+    romaji: ["kedo"]
+    meaning: "Nhưng, tuy nhiên (văn nói thân mật, nối 2 vế)"
+    subType: "conjunction"
+    note: "Dạng trang trọng hơn: けれど / けれども / が"
+  - prompt: "が (nối vế)"
+    kana: "が"
+    romaji: ["ga"]
+    meaning: "Nhưng, tuy nhiên; hoặc mở đầu câu lịch sự"
+    subType: "conjunction"
+    note: "VD: 日本語は難しいですが、おもしろいです。"
+  - prompt: "でも"
+    kana: "でも"
+    romaji: ["demo"]
+    meaning: "Nhưng mà, tuy nhiên (đứng đầu câu, hội thoại)"
+    subType: "conjunction"
+    note: "Tương đương văn viết của しかし"
+  - prompt: "しかし"
+    kana: "しかし"
+    romaji: ["shikashi", "sikasi"]
+    meaning: "Tuy nhiên, nhưng mà (văn viết / trang trọng)"
+    subType: "conjunction"
+    note: "Hay gặp trong bài đọc hiểu JLPT N4-N3"
+  - prompt: "けれども"
+    kana: "けれども"
+    romaji: ["keredomo"]
+    meaning: "Tuy nhiên, mặc dù vậy (lịch sự hơn けど)"
+    subType: "conjunction"
+    note: "Có thể đứng đầu câu hoặc nối giữa 2 vế"
+  - prompt: "そして"
+    kana: "そして"
+    romaji: ["soshite", "sosite"]
+    meaning: "Và rồi, vậy nên, sau đó, hơn nữa"
+    subType: "conjunction"
+    note: "Nối câu bổ sung ý hoặc diễn tiến hành động"
+  - prompt: "それから"
+    kana: "それから"
+    romaji: ["sorekara"]
+    meaning: "Sau đó; ngoài ra còn..."
+    subType: "conjunction"
+    note: "VD: 宿題をしました。それから、寝ました。"
+  - prompt: "だから"
+    kana: "だから"
+    romaji: ["dakara"]
+    meaning: "Vì vậy, cho nên (thân mật)"
+    subType: "conjunction"
+    note: "Dạng lịch sự: ですから"
+  - prompt: "ですから"
+    kana: "ですから"
+    romaji: ["desukara"]
+    meaning: "Vì vậy, do đó (lịch sự)"
+    subType: "conjunction"
+    note: "Hay đi với ý kiến/kết luận của người nói"
+  - prompt: "それで"
+    kana: "それで"
+    romaji: ["sorede"]
+    meaning: "Vì thế, thế là (dẫn ra kết quả thực tế đã xảy ra)"
+    subType: "conjunction"
+    note: "Khác だから: それで không dùng với câu rủ rê/mệnh lệnh"
+  - prompt: "それに"
+    kana: "それに"
+    romaji: ["soreni"]
+    meaning: "Hơn nữa, thêm vào đó (bổ sung cùng chiều tốt/xấu)"
+    subType: "conjunction"
+    note: "VD: この店は安い。それに、おいしい。"
+  - prompt: "しかも"
+    kana: "しかも"
+    romaji: ["shikamo", "sikamo"]
+    meaning: "Hơn nữa, không những thế mà còn (nhấn mạnh mạnh hơn それに)"
+    subType: "conjunction"
+    note: "Thường gặp trong đọc hiểu N4+/N3"
+  - prompt: "それとも"
+    kana: "それとも"
+    romaji: ["soretomo"]
+    meaning: "Hay là ~ (dùng trong câu hỏi lựa chọn 2 phương án)"
+    subType: "conjunction"
+    note: "VD: コーヒーにしますか。それとも、紅茶にしますか。"
+  - prompt: "または"
+    kana: "または"
+    romaji: ["mataha", "matawa"]
+    meaning: "Hoặc là (văn viết, thông báo, câu trần thuật)"
+    subType: "conjunction"
+    note: "Khác それとも: dùng trong câu khẳng định/hướng dẫn"
+  - prompt: "ところで"
+    kana: "ところで"
+    romaji: ["tokorode"]
+    meaning: "Nhân tiện đây, à này (chuyển sang chủ đề mới)"
+    subType: "conjunction"
+    note: "Dùng để đổi đề tài cuộc trò chuyện"
+  - prompt: "つまり"
+    kana: "つまり"
+    romaji: ["tsumari", "tumari"]
+    meaning: "Nói tóm lại, tức là"
+    subType: "conjunction"
+    note: "Tóm tắt lại ý vừa nêu trước đó (hay gặp trong N4-N3)"
+  - prompt: "たとえば"
+    kana: "たとえば"
+    romaji: ["tatoeba"]
+    meaning: "Ví dụ như là"
+    subType: "conjunction"
+    note: "Kanji: 例えば"
+  - prompt: "なぜなら"
+    kana: "なぜなら"
+    romaji: ["nazenara"]
+    meaning: "Bởi vì là (thường kết thúc câu bằng ～からだ / ～からです)"
+    subType: "conjunction"
+    note: "Giải thích lý do cho câu nêu ngay trước đó"
+  - prompt: "すると"
+    kana: "すると"
+    romaji: ["suruto"]
+    meaning: "Thế rồi, ngay lúc đó (sự việc xảy ra ngay sau hành động trước)"
+    subType: "conjunction"
+    note: "Hay gặp trong truyện kể / đọc hiểu N4"
+  - prompt: "ところが"
+    kana: "ところが"
+    romaji: ["tokoroga"]
+    meaning: "Thế nhưng mà (kết quả trái ngược hoàn toàn với dự đoán)"
+    subType: "conjunction"
+    note: "Mạnh và bất ngờ hơn しかし / でも"
+  - prompt: "ただし"
+    kana: "ただし"
+    romaji: ["tadashi", "tadasi"]
+    meaning: "Tuy nhiên, với điều kiện ngoại lệ là..."
+    subType: "conjunction"
+    note: "Hay gặp trong thông báo, nội quy (N4+/N3)"
+  - prompt: "だからといって"
+    kana: "だからといって"
+    romaji: ["dakaratoitte"]
+    meaning: "Dù nói vậy nhưng không có nghĩa là..."
+    subType: "conjunction"
+    note: "Phủ nhận suy luận quá đà (N4+/N3 hay gặp)"

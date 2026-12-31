@@ -1,0 +1,138 @@
+---
+domain: other
+group: "nghi_van"
+groupTitle: "05. Nghi vấn từ & Phó từ tần suất hay nhầm"
+---
+items:
+  - prompt: "だれ / どなた"
+    kana: "だれ / どなた"
+    romaji: ["dare", "donata"]
+    meaning: "Ai / Vị nào (どなた lịch sự hơn だれ)"
+    subType: "expression"
+    note: "どなた là kính ngữ của だれ"
+  - prompt: "どちら"
+    kana: "どちら"
+    romaji: ["dochira", "dotira"]
+    meaning: "Phía nào / Cái nào (trong 2 cái) / Ở đâu (lịch sự của どこ)"
+    subType: "expression"
+    note: "VD: お国はどちらですか (Quý quốc của anh ở đâu?)"
+  - prompt: "どれ"
+    kana: "どれ"
+    romaji: ["dore"]
+    meaning: "Cái nào (chọn từ 3 vật trở lên)"
+    subType: "expression"
+    note: "Phân biệt với どちら (chỉ dùng cho 2 vật)"
+  - prompt: "どんな"
+    kana: "どんな"
+    romaji: ["donna"]
+    meaning: "Như thế nào (đứng trước danh từ: どんな + N)"
+    subType: "expression"
+    note: "VD: どんな音楽が好きですか。"
+  - prompt: "どう / いかが"
+    kana: "どう / いかが"
+    romaji: ["dou", "ikaga"]
+    meaning: "Thế nào (いかが là dạng lịch sự của どう)"
+    subType: "expression"
+    note: "VD: コーヒーはいかがですか (Anh dùng cà phê nhé?)"
+  - prompt: "どうして / なぜ"
+    kana: "どうして / なぜ"
+    romaji: ["doushite", "dousite", "naze"]
+    meaning: "Tại sao (なぜ trang trọng/văn viết hơn どうして)"
+    subType: "expression"
+    note: "Trả lời thường kết thúc bằng ～からです"
+  - prompt: "どのぐらい"
+    kana: "どのぐらい"
+    romaji: ["donogurai"]
+    meaning: "Bao lâu / Khoảng bao nhiêu (hỏi khoảng thời gian, chi phí, mức độ)"
+    subType: "expression"
+    note: "VD: 日本語をどのぐらい勉強しましたか。"
+  - prompt: "いくつ"
+    kana: "いくつ"
+    romaji: ["ikutsu", "ikutu"]
+    meaning: "Mấy cái (số lượng 1-10) / Mấy tuổi (おいくつ lịch sự)"
+    subType: "expression"
+    note: "VD: りんごをいくつ買いましたか。"
+  - prompt: "いくら"
+    kana: "いくら"
+    romaji: ["ikura"]
+    meaning: "Bao nhiêu tiền; Dù bao nhiêu đi nữa (いくら～ても)"
+    subType: "expression"
+    note: "VD: これはいくらですか。いくら高くても買います。"
+  - prompt: "いつも"
+    kana: "いつも"
+    romaji: ["itsumo", "itumo"]
+    meaning: "Luôn luôn (100%)"
+    subType: "expression"
+    note: "Tần suất cao nhất"
+  - prompt: "たいてい"
+    kana: "たいてい"
+    romaji: ["taitei"]
+    meaning: "Thông thường, phần lớn (~80%)"
+    subType: "expression"
+    note: "VD: 日曜日はたいてい家にいます。"
+  - prompt: "よく"
+    kana: "よく"
+    romaji: ["yoku"]
+    meaning: "Thường xuyên (~70%); Rõ / Kỹ (よくわかります)"
+    subType: "expression"
+    note: "Có 2 nghĩa rất hay thi ở N5-N4"
+  - prompt: "ときどき"
+    kana: "ときどき"
+    romaji: ["tokidoki"]
+    meaning: "Thỉnh thoảng (~40%)"
+    subType: "expression"
+    note: "Kanji: 時々"
+  - prompt: "たまに"
+    kana: "たまに"
+    romaji: ["tamani"]
+    meaning: "Hiếm khi, lâu lâu mới (~15-20%)"
+    subType: "expression"
+    note: "Ít hơn ときどき, đi với câu khẳng định"
+  - prompt: "あまり～ない"
+    kana: "あまり～ない"
+    romaji: ["amari"]
+    meaning: "Không ~ lắm (đi với câu phủ định)"
+    subType: "expression"
+    note: "VD: あまり美味しくないです。"
+  - prompt: "ぜんぜん～ない"
+    kana: "ぜんぜん～ない"
+    romaji: ["zenzen"]
+    meaning: "Hoàn toàn không ~ (0%, đi với phủ định)"
+    subType: "expression"
+    note: "Kanji: 全然"
+  - prompt: "もう"
+    kana: "もう"
+    romaji: ["mou"]
+    meaning: "Đã ~ rồi (もうVた); Không còn ~ nữa (もうVない); Thêm nữa (もう一つ)"
+    subType: "expression"
+    note: "Rất hay ra đề phân biệt với まだ"
+  - prompt: "まだ"
+    kana: "まだ"
+    romaji: ["mada"]
+    meaning: "Vẫn còn ~ (khẳng định); Vẫn chưa ~ (まだVていません)"
+    subType: "expression"
+    note: "VD: もう食べましたか。— いいえ、まだです。"
+  - prompt: "やっと"
+    kana: "やっと"
+    romaji: ["yatto"]
+    meaning: "Cuối cùng cũng (sau nhiều nỗ lực, kết quả tốt đẹp)"
+    subType: "expression"
+    note: "VD: やっとN4に合格しました！"
+  - prompt: "ずっと"
+    kana: "ずっと"
+    romaji: ["zutto"]
+    meaning: "Suốt, mãi; Hơn hẳn (trong câu so sánh)"
+    subType: "expression"
+    note: "VD: 北海道は東京よりずっと涼しいです。"
+  - prompt: "だんだん"
+    kana: "だんだん"
+    romaji: ["dandan"]
+    meaning: "Dần dần (thay đổi từng chút theo thời gian)"
+    subType: "expression"
+    note: "Thường đi với ～なります"
+  - prompt: "すっかり"
+    kana: "すっかり"
+    romaji: ["sukkari"]
+    meaning: "Hoàn toàn, sạch trơn (thay đổi triệt để)"
+    subType: "expression"
+    note: "VD: 風邪がすっかり治りました (Cảm đã khỏi hẳn rồi)."

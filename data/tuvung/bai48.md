@@ -1,0 +1,126 @@
+---
+domain: vocab
+group: "48"
+groupTitle: "Bài 48 - Minna no Nihongo"
+---
+items:
+  - prompt: "降ろします・下ろします"
+    kana: "おろします"
+    romaji: ["oroshimasu", "orosimasu"]
+    meaning: "Cho xuống (xe), hạ xuống (hành lý)"
+    subType: "verb"
+    note: "Hán Việt: GIÁNG / HẠ · Tha động từ nhóm I (降ろす)"
+  - prompt: "届けます"
+    kana: "とどけます"
+    romaji: ["todokemasu"]
+    meaning: "Gửi tới, giao hàng, chuyển đến"
+    subType: "verb"
+    note: "Hán Việt: GIỚI · Tha động từ nhóm II (届ける)"
+  - prompt: "世話をします"
+    kana: "せわをします"
+    romaji: ["sewawoshimasu", "sewawosimasu", "sewaoshimasu"]
+    meaning: "Chăm sóc, trông nom"
+    subType: "verb"
+    note: "Hán Việt: THẾ THOẠI · Động từ nhóm III"
+  - prompt: "録音します"
+    kana: "ろくおんします"
+    romaji: ["rokuonshimasu", "rokuonsimasu"]
+    meaning: "Ghi âm, thu âm"
+    subType: "verb"
+    note: "Hán Việt: LỤC ÂM · Động từ nhóm III"
+  - prompt: "嫌"
+    kana: "いや"
+    romaji: ["iya"]
+    meaning: "Ghét, không thích, khó chịu"
+    subType: "adj"
+    note: "Hán Việt: HIỀM · Tính từ đuôi な"
+  - prompt: "塾"
+    kana: "じゅく"
+    romaji: ["juku"]
+    meaning: "Lớp học thêm, lò luyện thi"
+    subType: "noun"
+    note: "Hán Việt: THỤC"
+  - prompt: "生徒"
+    kana: "せいと"
+    romaji: ["seito"]
+    meaning: "Học sinh (cấp 2, cấp 3)"
+    subType: "noun"
+    note: "Hán Việt: SINH ĐỒ"
+  - prompt: "ファイル"
+    kana: "ファイル"
+    romaji: ["fairu", "fuairu", "huairu"]
+    meaning: "Tệp hồ sơ, tập tin (file)"
+    subType: "other"
+    note: "Từ mượn tiếng Anh: file"
+  - prompt: "自由に"
+    kana: "じゆうに"
+    romaji: ["jiyuuni", "ziyuuni"]
+    meaning: "Một cách tự do, thoải mái"
+    subType: "adv"
+    note: "Hán Việt: TỰ DO"
+  - prompt: "～間"
+    kana: "かん"
+    romaji: ["kan"]
+    meaning: "Trong khoảng ~ (thời gian)"
+    subType: "other"
+    note: "Hán Việt: GIAN · VD: 3日間 (trong 3 ngày)"
+  - prompt: "営業"
+    kana: "えいぎょう"
+    romaji: ["eigyou"]
+    meaning: "Kinh doanh, bán hàng"
+    subType: "noun"
+    note: "Hán Việt: DOANH NGHIỆP"
+  - prompt: "それまでに"
+    kana: "それまでに"
+    romaji: ["soremadeni"]
+    meaning: "Trước lúc đó, cho đến lúc đó"
+    subType: "adv"
+    note: "Chỉ thời hạn hoàn thành công việc"
+  - prompt: "かまいません"
+    kana: "かまいません"
+    romaji: ["kamaimasen"]
+    meaning: "Không sao, không phiền, không thành vấn đề"
+    subType: "verb"
+    note: "Phủ định của かまいます (Động từ nhóm I)"
+  - prompt: "楽しみます"
+    kana: "たのしみます"
+    romaji: ["tanoshimimasu", "tanosimimasu"]
+    meaning: "Tận hưởng, thưởng thức, vui hưởng"
+    subType: "verb"
+    note: "Hán Việt: LẠC · Động từ nhóm I (楽しむ)"
+  - prompt: "親"
+    kana: "おや"
+    romaji: ["oya"]
+    meaning: "Bố mẹ, cha mẹ"
+    subType: "noun"
+    note: "Hán Việt: THÂN"
+  - prompt: "小学生"
+    kana: "しょうがくせい"
+    romaji: ["shougakusei"]
+    meaning: "Học sinh tiểu học"
+    subType: "noun"
+    note: "Hán Việt: TIỂU HỌC SINH"
+  - prompt: "～パーセント"
+    kana: "パーセント"
+    romaji: ["paasento", "pasento"]
+    meaning: "Phần trăm (%)"
+    subType: "other"
+    note: "Từ mượn tiếng Anh: percent"
+  - prompt: "その次"
+    kana: "そのつぎ"
+    romaji: ["sonotsugi", "sonotugi"]
+    meaning: "Tiếp theo sau đó, kế tiếp"
+    subType: "noun"
+    note: "Hán Việt: THỨ"
+  - prompt: "習字"
+    kana: "しゅうじ"
+    romaji: ["shuuji", "shuuzi"]
+    meaning: "Tập viết chữ đẹp, thư pháp"
+    subType: "noun"
+    note: "Hán Việt: TẬP TỰ"
+  - prompt: "普通"
+    kana: "ふつう"
+    romaji: ["futsuu", "hutuu"]
+    meaning: "Thông thường, bình thường"
+    subType: "noun"
+    note: "Hán Việt: PHỔ THÔNG"

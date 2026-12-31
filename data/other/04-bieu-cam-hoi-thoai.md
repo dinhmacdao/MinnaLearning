@@ -1,0 +1,126 @@
+---
+domain: other
+group: "bieu_cam"
+groupTitle: "04. Biểu cảm, Thán từ & Từ đệm hội thoại"
+---
+items:
+  - prompt: "はい"
+    kana: "はい"
+    romaji: ["hai"]
+    meaning: "Vâng, dạ, đúng rồi (lịch sự)"
+    subType: "expression"
+    note: "Cũng dùng khi đáp lời gọi tên hoặc trao đồ"
+  - prompt: "いいえ"
+    kana: "いいえ"
+    romaji: ["iie"]
+    meaning: "Không, không phải (lịch sự)"
+    subType: "expression"
+    note: "Thân mật: ううん"
+  - prompt: "うん"
+    kana: "うん"
+    romaji: ["un"]
+    meaning: "Ừ, ừm (thân mật của はい)"
+    subType: "expression"
+    note: "Chỉ dùng với bạn bè, gia đình, người nhỏ tuổi hơn"
+  - prompt: "ううん"
+    kana: "ううん"
+    romaji: ["uun"]
+    meaning: "Không, không đâu (thân mật của いいえ)"
+    subType: "expression"
+    note: "Đọc kéo dài 2 nhịp khác với うん"
+  - prompt: "なるほど"
+    kana: "なるほど"
+    romaji: ["naruhodo"]
+    meaning: "Ra là vậy, đúng thế nhỉ (bày tỏ sự hiểu ra)"
+    subType: "expression"
+    note: "Tránh dùng trực tiếp với cấp trên (dùng よくわかりました)"
+  - prompt: "やっぱり"
+    kana: "やっぱり"
+    romaji: ["yappari"]
+    meaning: "Quả nhiên là, đúng như mình nghĩ; xét cho cùng vẫn..."
+    subType: "expression"
+    note: "Dạng trang trọng hơn: やはり"
+  - prompt: "もちろん"
+    kana: "もちろん"
+    romaji: ["mochiron", "motiron"]
+    meaning: "Tất nhiên rồi, đương nhiên rồi"
+    subType: "expression"
+    note: "Kanji: 勿論"
+  - prompt: "たしかに"
+    kana: "たしかに"
+    romaji: ["tashikani", "tasikani"]
+    meaning: "Đúng là như vậy, quả thực là"
+    subType: "expression"
+    note: "Kanji: 確かに (hay đi trước ý phản biện nhẹ けど/が)"
+  - prompt: "ぜひ"
+    kana: "ぜひ"
+    romaji: ["zehi"]
+    meaning: "Nhất định, bằng mọi giá (đi với たい / てください)"
+    subType: "expression"
+    note: "VD: ぜひ日本へ行きたいです。ぜひ遊びに来てください。"
+  - prompt: "きっと"
+    kana: "きっと"
+    romaji: ["kitto"]
+    meaning: "Chắc chắn là (suy đoán có độ tin cậy cao của người nói)"
+    subType: "expression"
+    note: "Thường đi với でしょう / と思います"
+  - prompt: "たぶん"
+    kana: "たぶん"
+    romaji: ["tabun"]
+    meaning: "Có lẽ, chắc là (độ chắc chắn khoảng 60-70%)"
+    subType: "expression"
+    note: "Kanji: 多分 · Hay đi với でしょう / と思います"
+  - prompt: "もしかしたら"
+    kana: "もしかしたら"
+    romaji: ["moshikashitara", "mosikasitara"]
+    meaning: "Biết đâu chừng, có khả năng là (hay đi với かもしれません)"
+    subType: "expression"
+    note: "Độ chắc chắn thấp hơn たぶん (~30-50%)"
+  - prompt: "まさか"
+    kana: "まさか"
+    romaji: ["masaka"]
+    meaning: "Không đời nào, chẳng lẽ nào (ngạc nhiên, khó tin)"
+    subType: "expression"
+    note: "Thường đi với câu phủ định hoặc はずがない"
+  - prompt: "ちょっと"
+    kana: "ちょっと"
+    romaji: ["chotto", "tyotto"]
+    meaning: "Một chút; dùng để từ chối khéo (hơi khó...)"
+    subType: "expression"
+    note: "VD: 明日はちょっと… (Ngày mai thì tôi hơi bận chút...)"
+  - prompt: "ええと"
+    kana: "ええと"
+    romaji: ["eeto"]
+    meaning: "À..., ừm... (từ đệm khi đang suy nghĩ)"
+    subType: "expression"
+    note: "Tương tự あのう khi mở lời"
+  - prompt: "まあ"
+    kana: "まあ"
+    romaji: ["maa"]
+    meaning: "Ừ thì, cũng tạm được, thôi kệ..."
+    subType: "expression"
+    note: "VD: まあまあです (Cũng bình thường / tạm ổn)"
+  - prompt: "しまった"
+    kana: "しまった"
+    romaji: ["shimatta", "simatta"]
+    meaning: "Chết rồi! Thôi tiêu rồi! (khi lỡ quên hoặc làm hỏng việc)"
+    subType: "expression"
+    note: "Biểu đạt sự hối tiếc bất ngờ"
+  - prompt: "よかった"
+    kana: "よかった"
+    romaji: ["yokatta"]
+    meaning: "May quá! Tốt quá rồi!"
+    subType: "expression"
+    note: "Bày tỏ sự nhẹ nhõm hoặc vui mừng"
+  - prompt: "だめ"
+    kana: "だめ"
+    romaji: ["dame"]
+    meaning: "Không được, hỏng rồi, vô ích"
+    subType: "expression"
+    note: "VD: ここで写真を撮ってはだめです。"
+  - prompt: "へえ"
+    kana: "へえ"
+    romaji: ["hee"]
+    meaning: "Ồ vậy à! Thế cơ à! (ngạc nhiên, hứng thú khi nghe chuyện)"
+    subType: "expression"
+    note: "Dùng nhiều trong hội thoại tự nhiên (aizuchi)"

@@ -1,0 +1,132 @@
+---
+domain: vocab
+group: "18"
+groupTitle: "Bài 18 - Minna no Nihongo"
+---
+items:
+  - prompt: "できます"
+    kana: "できます"
+    romaji: ["dekimasu"]
+    meaning: "có thể"
+    subType: "verb"
+    note: "Nhóm II"
+  - prompt: "洗います"
+    kana: "あらいます"
+    romaji: ["araimasu"]
+    meaning: "rửa, giặt"
+    subType: "verb"
+    note: "TẨY - Nhóm I"
+  - prompt: "弾きます"
+    kana: "ひきます"
+    romaji: ["hikimasu"]
+    meaning: "chơi (nhạc cụ dây, đàn piano)"
+    subType: "verb"
+    note: "ĐÀN - Nhóm I"
+  - prompt: "歌います"
+    kana: "うたいます"
+    romaji: ["utaimasu"]
+    meaning: "hát"
+    subType: "verb"
+    note: "CA - Nhóm I"
+  - prompt: "集めます"
+    kana: "あつめます"
+    romaji: ["atsumemasu", "atumemasu"]
+    meaning: "sưu tầm, thu thập"
+    subType: "verb"
+    note: "TẬP - Nhóm II"
+  - prompt: "捨てます"
+    kana: "すてます"
+    romaji: ["sutemasu"]
+    meaning: "vứt, bỏ đi"
+    subType: "verb"
+    note: "XẢ - Nhóm II"
+  - prompt: "換えます"
+    kana: "かえます"
+    romaji: ["kaemasu"]
+    meaning: "đổi (tiền)"
+    subType: "verb"
+    note: "HOÁN - Nhóm II"
+  - prompt: "運転します"
+    kana: "うんてんします"
+    romaji: ["untenshimasu", "untensimasu"]
+    meaning: "lái xe"
+    subType: "verb"
+    note: "VẬN CHUYỂN - Nhóm III"
+  - prompt: "予約します"
+    kana: "よやくします"
+    romaji: ["yoyakushimasu", "yoyakusimasu"]
+    meaning: "đặt trước"
+    subType: "verb"
+    note: "DỰ ƯỚC - Nhóm III"
+  - prompt: "ピアノ"
+    kana: "ピアノ"
+    romaji: ["piano"]
+    meaning: "đàn piano"
+    subType: "noun"
+    note: "Từ mượn (piano)"
+  - prompt: "～メートル"
+    kana: "～メートル"
+    romaji: ["meetoru", "metoru"]
+    meaning: "~ mét"
+    subType: "other"
+    note: "Từ mượn (meter) - Đơn vị đo độ dài"
+  - prompt: "現金"
+    kana: "げんきん"
+    romaji: ["genkin"]
+    meaning: "tiền mặt"
+    subType: "noun"
+    note: "HIỆN KIM"
+  - prompt: "趣味"
+    kana: "しゅみ"
+    romaji: ["shumi", "syumi"]
+    meaning: "sở thích"
+    subType: "noun"
+    note: "THÚ VỊ"
+  - prompt: "日記"
+    kana: "にっき"
+    romaji: ["nikki"]
+    meaning: "nhật ký"
+    subType: "noun"
+    note: "NHẬT KÝ"
+  - prompt: "祈り"
+    kana: "いのり"
+    romaji: ["inori"]
+    meaning: "lời cầu nguyện"
+    subType: "noun"
+    note: "KỲ (thường nói お祈り)"
+  - prompt: "課長"
+    kana: "かちょう"
+    romaji: ["kachou", "katyou"]
+    meaning: "trưởng phòng (tổ trưởng)"
+    subType: "noun"
+    note: "KHÓA TRƯỞNG"
+  - prompt: "部長"
+    kana: "ぶちょう"
+    romaji: ["buchou", "butyou"]
+    meaning: "trưởng ban, giám đốc bộ phận"
+    subType: "noun"
+    note: "BỘ TRƯỞNG"
+  - prompt: "社長"
+    kana: "しゃちょう"
+    romaji: ["shachou", "syatyou"]
+    meaning: "giám đốc công ty"
+    subType: "noun"
+    note: "XÃ TRƯỞNG"
+  - prompt: "動物"
+    kana: "どうぶつ"
+    romaji: ["doubutsu", "doubutu"]
+    meaning: "động vật"
+    subType: "noun"
+    note: "ĐỘNG VẬT"
+  - prompt: "馬"
+    kana: "うま"
+    romaji: ["uma"]
+    meaning: "con ngựa"
+    subType: "noun"
+    note: "MÃ"
+  - prompt: "インターネット"
+    kana: "インターネット"
+    romaji: ["intaanetto", "intanetto"]
+    meaning: "mạng Internet"
+    subType: "noun"
+    note: "Từ mượn (internet)"

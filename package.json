@@ -1,29 +1,19 @@
 {
-  "name": "project-nihongo",
+  "name": "project-nihongo-monorepo",
   "private": true,
-  "version": "0.1.0",
-  "type": "module",
+  "version": "0.2.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
-  },
-  "dependencies": {
-    "firebase": "^11.4.0",
-    "js-yaml": "^4.1.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
-  "devDependencies": {
-    "@types/js-yaml": "^4.0.9",
-    "@types/react": "^18.3.18",
-    "@types/react-dom": "^18.3.5",
-    "@vitejs/plugin-react": "^4.3.4",
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.4.49",
-    "tailwindcss": "^3.4.17",
-    "typescript": "^5.7.3",
-    "vite": "^6.1.0"
+    "dev": "npm --workspace=@nihongo/web run dev",
+    "dev:web": "npm --workspace=@nihongo/web run dev",
+    "dev:mobile": "npm --workspace=@nihongo/mobile run dev",
+    "build": "npm run build:web && npm run build:mobile",
+    "build:web": "npm --workspace=@nihongo/web run build",
+    "build:mobile": "npm --workspace=@nihongo/mobile run build",
+    "mobile:sync": "npm --workspace=@nihongo/mobile run cap:sync",
+    "mobile:apk": "npm --workspace=@nihongo/mobile run build:apk"
   }
 }

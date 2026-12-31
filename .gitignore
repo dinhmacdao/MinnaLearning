@@ -16,6 +16,13 @@ firebase-debug.log
 firestore-debug.log
 ui-debug.log
 
+# Android / Capacitor local build artifacts
+apps/mobile/android/.gradle/
+apps/mobile/android/app/build/
+apps/mobile/android/build/
+apps/mobile/android/local.properties
+apps/mobile/android/capacitor-cordova-android-plugins/build/
+
 # Editor / OS
 .vscode/*
 !.vscode/extensions.json
@@ -23,7 +30,3 @@ ui-debug.log
 .DS_Store
 Thumbs.db
 *.local
-
-# Else
-old-app.html
-*.md
